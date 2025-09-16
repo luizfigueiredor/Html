@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Language School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5efeb; /* Beige */
+      color: #2f4156; /* Navy */
+    }
+
+    /* Banner */
+    .banner {
+      background-color: #2f4156; /* Navy */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 300px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .banner img {
+      width: 350px;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeSlide 2s ease forwards;
+    }
+
+    @keyframes fadeSlide {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Conteúdo */
+    .conteudo {
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #2f4156; /* Navy */
+    }
+
+    p {
+      color: #557c8d; /* Teal */
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner com animação -->
+  <div class="banner">
+    <img src="logo.png" alt="Logo Global Language School">
+  </div>
+
+  <!-- Conteúdo -->
+  <div class="conteudo">
+    <h1>Bem-vindo à Global Language School</h1>
+    <p>Aprenda novos idiomas com métodos modernos e professores especializados. Conecte-se ao mundo através da comunicação.</p>
+  </div>
+
+</body>
+</html>

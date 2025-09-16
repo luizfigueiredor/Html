@@ -1,0 +1,42 @@
+/* * = Aplica a todos elementos */
+* {
+    margin: 20;
+    padding: 20;
+    box-sizing: border-box;
+}
+/* .classe = Reutilizável */
+.destaque{
+    color: blue;
+    font-weight: bold;
+}
+/* #id = Único, para um elemento específico */
+#titulo-principal {
+    color: red;
+    text-align: center;
+}
+/* tag = Altera todos os elementos daquela tag */
+p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+/* h1,h2,h3 = Agrupamento de seletores */
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+    color: darkgreen;
+}
+
+h4 {
+    line-height: 1.5;
+    letter-spacing: 2px;
+    word-spacing: 7px;
+}
+
+img {
+        width: 300px;
+        border: 3px solid red;
+        display: block;
+        margin: auto;
+    }
+ul {
+    list-style-type: circle;
+}
